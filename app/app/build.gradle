@@ -1,0 +1,16 @@
+plugins { id 'com.android.application' }
+android {
+    namespace 'kz.diary.local'
+    compileSdk 35
+    defaultConfig {
+        applicationId 'kz.diary.local'
+        minSdk 26
+        targetSdk 35
+        versionCode 12
+        versionName '1.2.1'
+    }
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_1_8
+        targetCompatibility JavaVersion.VERSION_1_8
+    }
+}
